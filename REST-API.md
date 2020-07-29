@@ -5,6 +5,7 @@
 | POST | /users/ | Create a new user | **Mentor** |
 | GET | /users/id/{id} | Get user with id | None |
 | GET | /users/search?name={name} | Get users with names starting with {name} (case insensitive) | None |
+| GET | /users/all | Get all users | None |
 | PUT | /users/{id} | Update user with id | **Mentor** |
 
 ## Schema
