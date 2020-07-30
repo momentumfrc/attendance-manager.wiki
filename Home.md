@@ -1,1 +1,1 @@
-Welcome to the attendence-meister wiki!
+Welcome to the attendence-master wiki!
