@@ -34,6 +34,7 @@
   "subjectId": 2,
   "type": "in"|"out",
   "registrarId": 1,
+  "date": "@1596403190",
   "notes": ""
 }
 ```
