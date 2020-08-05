@@ -1,19 +1,18 @@
-# /users/
+# /students/
 ## Methods
 | Method | URL | Description | Required Role |
 | --- | --- | --- | --- |
-| POST | /users/ | Create a new user | **Mentor** |
-| GET | /users/id/{id} | Get user with id | None |
-| GET | /users/search?name={name} | Get users with names starting with {name} (case insensitive) | None |
-| GET | /users/all | Get all users | None |
-| PUT | /users/{id} | Update user with id | **Mentor** |
+| POST | /students/ | Create a new student | **Mentor** |
+| GET | /students/id/{id} | Get student with id | None |
+| GET | /students/search?name={name} | Get students with names starting with {name} (case insensitive) | None |
+| GET | /students/all | Get all students | None |
+| PUT | /students/{id} | Update students with id | **Mentor** |
 
 ## Schema
 ```
 {
   "id": 1,
-  "name": "Jordan Powers",
-  "role": "student"|"mentor"|"tool",
+  "name": "Jordan Powers"
 }
 ```
 
