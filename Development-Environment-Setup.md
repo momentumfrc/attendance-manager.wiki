@@ -42,7 +42,7 @@ Docker fundamentally uses Linux-specific kernel features. As such, Docker will o
    1. When prompted, ensure the Enable WSL 2 Features option is selected on the Configuration page.
    1. Follow the prompts to complete the installation of Docker desktop.
 
-## Visual Studio
+## Visual Studio Code
 1. Install the [Remote - Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension
 2. Clone this repository and open it in Visual Studio Code
 3. Open the VSCode command prompt (F1) and enter the command `Remote-Containers: Reopen in Container`
