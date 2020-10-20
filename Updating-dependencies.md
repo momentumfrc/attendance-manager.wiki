@@ -1,4 +1,4 @@
-# Updating Dependencies
+## Why
 As time passes, dependencies will have security patches which should be included in the project.
 Luckily, the process of updating dependencies is made relatively simple by the `composer` and `npm` package managers.
 ## Steps
