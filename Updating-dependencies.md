@@ -16,4 +16,16 @@ Luckily, the process of updating dependencies is made relatively simple by the `
    ```
    npm update
    ```
+1. Verify that you didn't break anything
+   ```
+   php artisan test
+   ```
+1. Commit and push the changes
+   ```
+   git add ..
+   git commit -m "Update dependencies"
+   git push
+   ```
+
+
 <!-- todo: instructions for updating attendence-client subfolder -->
